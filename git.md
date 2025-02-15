@@ -1,3 +1,7 @@
 # gitの運用について
 
-ブランチ名
+main
+relese
+develop
+feature
+
