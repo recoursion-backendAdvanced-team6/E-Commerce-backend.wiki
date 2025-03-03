@@ -1,6 +1,9 @@
 ## docker desktopが無い場合はインストール
 https://www.docker.com/ja-jp/products/docker-desktop/
 
+## 情報
+- 3/3時点では、開発環境用にDockerは作成されています。 Dockerを利用することで重くなり開発速度に影響が出る場合はとりあえずDockerを利用せずローカルのDBを利用してください
+
 ## 隠蔽する情報
 アカウントなどの外部に漏れてはいけない情報はgithub上に載せないよう注意。
 
