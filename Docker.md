@@ -15,7 +15,7 @@ docker-compose.ymlだけの場合はファイル名を省略できます。
 コンテナを落とす  
 `docker-compose <ファイル名> down   # down: 停止, -v: ボリューム削除`
 
-.env や config/ の設定を変更したが、反映されないとき　　
+.env や config/ の設定を変更したが、反映されないとき  
 `php artisan config:clear`  
 
 ## 初回だけ確認
