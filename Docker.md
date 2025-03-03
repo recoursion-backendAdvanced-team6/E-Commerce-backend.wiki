@@ -53,7 +53,7 @@ sqliteやエラーになる場合は、一度　php artisan config:clear　を�
 7. migrateを実行
 ` php artisan migrate `
 
-8. テーブルが作成されているか確認　　
+8. テーブルが作成されているか確認  
 外部ツール又は、ターミナルから確認
 ```
 use database_name;
