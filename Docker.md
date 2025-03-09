@@ -39,6 +39,13 @@ DB_PASSWORD= Dockerで設定したユーザーのパスワード
 仮でこのようにしています
 開発環境: env.development
 本番環境
+
+env.development
+MYSQL_ROOT_PASSWORD=""
+MYSQL_DATABASE="ecommerce_app"
+MYSQL_USER="ecommerce_user"
+MYSQL_PASSWORD=""
+
 ```
 4. docker-composeを起動  
 `docker-compose -f docker-compose.local.yml up -d --build`
