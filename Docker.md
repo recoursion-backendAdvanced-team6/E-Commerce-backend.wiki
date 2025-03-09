@@ -41,7 +41,7 @@ DB_PASSWORD= Dockerで設定したユーザーのパスワード
 本番環境
 ```
 4. docker-composeを起動  
-`docker-compose docker-compose.local.yml up -d --build`
+`docker-compose -f docker-compose.local.yml up -d --build`
 
 5. ローカルからコンテナのDBに接続できるか確認  
 `mysql -h 127.0.0.1 -P 3304 -u root又はsuername -p`
